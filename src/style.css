@@ -1,5 +1,26 @@
-@import "bootstrap/dist/css/bootstrap.min.css";
-
-body{
-    background: white;
+style.css
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
 }
+h1 {
+  color: black;
+  text-align: center;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 50vh;
+  margin: 0;
+  font-size: 70px;
+}
+#excuse {
+  color: black;
+  text-align: center;
+  font-size: 50px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  height: 10vh; 
+  margin: 0;
+}
+

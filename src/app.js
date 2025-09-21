@@ -1,11 +1,14 @@
-import "bootstrap";
-import "./style.css";
 
+let who = ['Mi vecino', 'El profesor', 'Un extraterrestre', 'Mi gato', 'El repartidor'];
+let action = ['tiró', 'escondió', 'quemó', 'olvidó', 'perdió'];
+let what = ['mis llaves', 'mi mochila', 'los apuntes', 'la bici', 'mi sandwich'];
+let when = ['esta mañana', 'ayer por la noche', 'cuando iba al trabajo', 'en medio de la clase', 'durante la siesta'];
 
-import "./assets/img/rigo-baby.jpg";
-import "./assets/img/4geeks.ico";
+function randomElement(arr) {
+  return arr[Math.floor(Math.random() * arr.length)];
+}
 
-window.onload = function() {
-  //write your code here
-  console.log("Hello Rigo from the console!");
+window.onload = () => {
+  document.getElementById("excuse").innerHTML =
+    `${randomElement(who)} ${randomElement(action)} ${randomElement(what)} ${randomElement(when)}.`;
 };
